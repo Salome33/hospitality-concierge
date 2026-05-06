@@ -1,0 +1,23 @@
+name: Deploy Concierge API to Cloud Run
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "backend/**"
+      - ".github/workflows/deploy.yml"
+
+jobs:
+  deploy:
+    uses: Salome33/cloudrun-workflows/.github/workflows/cloudrun-reusable.yml@main
+    with:
+      service_name: "hospitality-concierge-api"
+      region: "us-central1"
+      gar_location: "us-central1"
+      gar_repository: "legaltech-apis"
+      image_name: "hospitality-concierge-api"
+      workdir: "backend"
+    secrets:
+      GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+      GCP_PROJECT_ID: ${{ secrets.GCP_PROJECT_ID }}
