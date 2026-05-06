@@ -1,0 +1,31 @@
+body{
+  margin:0;
+  font-family:"Segoe UI",Arial,sans-serif;
+  background: radial-gradient(circle at 15% 10%, rgba(16,185,129,.18), transparent 35%),
+              radial-gradient(circle at 90% 20%, rgba(59,130,246,.16), transparent 38%),
+              linear-gradient(135deg,#f0fdf4 0%,#f8fafc 55%,#eff6ff 100%);
+  color:#0f172a;
+}
+.container{max-width:980px;margin:28px auto;padding:0 16px 28px}
+.container.auth-only{max-width:620px}
+.hero{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:18px;padding:20px;border-radius:14px;background:linear-gradient(120deg,#064e3b 0%,#0f766e 50%,#1d4ed8 100%);color:#f8fbff;box-shadow:0 14px 34px rgba(15,23,42,.22)}
+.eyebrow{margin:0 0 6px;color:#bbf7d0;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.hero h1{margin:0;font-size:38px;line-height:1.15}
+.subtitle{margin:8px 0 0;max-width:720px;color:#dcfce7}
+.card{background:rgba(255,255,255,.95);border:1px solid #dbe5f3;border-radius:14px;box-shadow:0 10px 24px rgba(14,31,53,.08);padding:18px;margin-bottom:16px}
+.card h2{margin:0 0 12px}
+.notice{margin-bottom:10px;padding:10px 12px;border-radius:8px;background:#ecfeff;border:1px solid #a5f3fc;color:#0c4a6e;font-size:14px}
+.auth-card{border-left:5px solid #10b981}
+.module-card{border-left:5px solid #1d4ed8}
+input,textarea,button{width:100%;margin-top:6px;margin-bottom:12px;padding:10px 12px;box-sizing:border-box;border-radius:8px;border:1px solid #c6cedd;font-size:14px}
+button{background:linear-gradient(135deg,#10b981,#059669);color:white;border:none;cursor:pointer;font-weight:700;box-shadow:0 6px 16px rgba(16,185,129,.25);transition:transform .15s ease,filter .15s ease}
+button:hover{filter:brightness(.98);transform:translateY(-1px)}
+.danger{width:auto;background:linear-gradient(135deg,#ef4444,#b91c1c);padding:10px 14px;box-shadow:0 6px 14px rgba(185,28,28,.28)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions button:last-child{background:linear-gradient(135deg,#2563eb,#1d4ed8);box-shadow:0 6px 16px rgba(29,78,216,.25)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result-box{border:1px solid #c7d2fe;background:linear-gradient(180deg,#f8fbff,#eef2ff);border-radius:12px;padding:12px}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:linear-gradient(135deg,#0ea5e9,#2563eb);color:white;font-size:12px;font-weight:800;letter-spacing:.02em}
+ul{margin:8px 0 0;padding-left:18px}
+li{margin-bottom:6px}
+@media(max-width:768px){.hero{flex-direction:column}.hero h1{font-size:28px}.actions{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
